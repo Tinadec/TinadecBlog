@@ -3,9 +3,10 @@ title: 用 CSS 变量组织一套可切换的主题
 description: 为什么把配色和尺寸都收敛到 CSS 变量里，换肤会变得非常简单。
 pubDate: 2026-06-20
 lang: zh-CN
-category: 创意
+category: design
 author: Tinadec
 tags: [CSS, 主题]
+cover: /images/theme-with-css-vars.jpg
 featured: true
 draft: false
 ---
@@ -16,7 +17,7 @@ draft: false
 
 - 换配色只改一处，不用全局搜索替换
 - 深色/浅色切换只是换一组变量
-- 组件里只引用语义变量，文章排版也能自动跟随主题
+- 组件里只引用语义变量，文章排版与代码高亮也能自动跟随主题
 
 ```css
 :root {

@@ -3,9 +3,10 @@ title: Deterministic Monochrome Thumbnails Instead of Placeholders
 description: Generating stable Zinc tonal gradients from each post slug so index cards remain crisp even without custom cover art.
 pubDate: 2026-06-14
 lang: en
-category: Engineering
+category: engineering
 author: Tinadec
 tags: [Design, Engineering]
+cover: /images/gradient-thumbnails.jpg
 draft: false
 ---
 
@@ -27,4 +28,4 @@ export function monochromeSurfaceFor(seed: string) {
 }
 ```
 
-When you have real artwork, drop it into `public/images/` and set `cover: /media/blog/your-image.jpg` in frontmatter to override the default surface.
+When you have real artwork, drop it into `images/` and set `cover: /images/your-image.jpg` in frontmatter to override the default surface.

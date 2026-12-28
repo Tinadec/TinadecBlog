@@ -3,9 +3,10 @@ title: 缺省缩略图：用确定性纹理代替占位图
 description: 没有配图时，用文章 slug 生成稳定的单色灰度梯度封面，列表依然克制耐看。
 pubDate: 2026-06-14
 lang: zh-CN
-category: 工程
+category: engineering
 author: Tinadec
 tags: [设计, 工程]
+cover: /images/gradient-thumbnails.jpg
 draft: false
 ---
 
@@ -27,4 +28,4 @@ export function monochromeSurfaceFor(seed: string) {
 }
 ```
 
-想用真实配图时，把图片放到 `public/images/` 并在 frontmatter 里添加 `cover: /media/blog/xxx.jpg` 即可覆盖默认封面。
+想用真实配图时，把图片放到 `images/` 并在 frontmatter 里添加 `cover: /images/xxx.jpg` 即可覆盖默认封面。

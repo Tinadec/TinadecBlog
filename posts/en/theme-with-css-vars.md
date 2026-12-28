@@ -3,9 +3,10 @@ title: Organizing Switchable Themes with CSS Variables
 description: Why centralizing palette tokens and spacing scales in CSS variables makes dark and light theming effortless.
 pubDate: 2026-06-20
 lang: en
-category: Design
+category: design
 author: Tinadec
 tags: [CSS, Theming]
+cover: /images/theme-with-css-vars.jpg
 featured: true
 draft: false
 ---
@@ -16,7 +17,7 @@ Both the main Tinadec site and the blog express every visual decision through CS
 
 - Update the palette in a single place instead of sweeping through components
 - Switching between light and dark modes simply swaps variable values
-- Article typography automatically inherits semantic tokens without bespoke overrides
+- Article typography and syntax highlighting automatically inherit semantic tokens
 
 ```css
 :root {

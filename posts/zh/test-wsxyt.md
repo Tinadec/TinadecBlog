@@ -3,7 +3,7 @@ title: WSXYT 测试文章
 description: 用来验证 GitHub Actions 自动发布流程的测试文章。
 pubDate: 2026-07-05
 lang: zh-CN
-category: 测试
+category: engineering
 author: WSXYT
 tags: [测试]
 featured: false

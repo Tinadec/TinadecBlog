@@ -1,0 +1,61 @@
+{
+  "heroImage": "/images/hero.jpg",
+  "eyebrow": {
+    "zh-CN": "TINADEC 工程志",
+    "en": "TINADEC JOURNAL"
+  },
+  "title": {
+    "zh-CN": "Tinadec 博客",
+    "en": "Tinadec Blog"
+  },
+  "subtitle": {
+    "zh-CN": "记录多智能体工作台、协作平台与运行时背后的架构思考、工程实践与版本演进。",
+    "en": "Engineering notes, architecture decisions, and updates across Tinadec’s multi-agent workbench, collaboration platform, and runtime."
+  },
+  "categories": [
+    {
+      "key": "company",
+      "label": {
+        "zh-CN": "公司",
+        "en": "Company"
+      },
+      "description": {
+        "zh-CN": "团队动态、品牌理念与重要里程碑。",
+        "en": "Team updates, philosophy, and milestones."
+      }
+    },
+    {
+      "key": "product",
+      "label": {
+        "zh-CN": "产品",
+        "en": "Product"
+      },
+      "description": {
+        "zh-CN": "TinadecOffice、TinadecDenv 与工具链功能演进。",
+        "en": "Releases and product thinking across TinadecOffice, TinadecDenv, and our toolchain."
+      }
+    },
+    {
+      "key": "engineering",
+      "label": {
+        "zh-CN": "工程",
+        "en": "Engineering"
+      },
+      "description": {
+        "zh-CN": "运行时、架构解耦、性能与可靠性实践。",
+        "en": "Runtimes, decoupled architecture, performance, and reliability."
+      }
+    },
+    {
+      "key": "design",
+      "label": {
+        "zh-CN": "设计",
+        "en": "Design"
+      },
+      "description": {
+        "zh-CN": "单色 Zinc 视觉语言、主题系统与交互细节。",
+        "en": "Monochrome Zinc design language, theming systems, and interaction craft."
+      }
+    }
+  ]
+}
