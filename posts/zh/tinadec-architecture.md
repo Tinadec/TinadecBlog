@@ -38,7 +38,7 @@ Tinadec 从第一天起就做了一个更克制、也更工程化的决定：**�
 
 ## 二、DmaEA 双层编排与审批门
 
-只让一个 Agent 既规划任务又直接改代码、跑命令，很容易在长上下文里漂移或越权。`TinadecCore` 的核心机制是 **DmaEA 双层编排**：把**治理层（Operation Layer）**和**执行层（Execution Layer）**硬性拆开。
+只让一个 Agent 既规划任务又直接改代码、跑命令，很容易在长上下文里漂移或越权。`TinadecCore` 的核心机制是 **DmaEA 双层编排**：把 **治理层（Operation Layer）** 和 **执行层（Execution Layer）** 硬性拆开。
 
 ![DmaEA 双层编排与审批门流程图](/images/arch-dmaea-loop.jpg)
 
