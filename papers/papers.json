@@ -1,3 +1,172 @@
 {
-  "papers": []
+  "papers": [
+    {
+      "id": "whitepaper-tinadec-office-zh",
+      "file": "whitepaper-tinadec-office.zh-CN.pdf",
+      "title": {
+        "zh-CN": "TinadecOffice 技术白皮书：超越单循环 Coding Harness 的可治理多智能体工作台（中文版）",
+        "en": "TinadecOffice Technical Whitepaper: Beyond Single-Loop Coding Harnesses (Chinese Edition)"
+      },
+      "abstract": {
+        "zh-CN": "面向后 Codex / Claude Code / DeepSeek dsh-superagent / MiniMax Code 时代，系统阐述 TinadecOffice 四产品严格解耦、TinadecCore 唯一状态权威、DmaEA 双层治理引擎、Companion 元智能体控制面与四层可逆长记忆，以及 Peers 本地权威跨设备零信任协同架构。",
+        "en": "Chinese edition of the TinadecOffice v1.0 technical whitepaper covering four-product strict decoupling, TinadecCore as sole authority, DmaEA dual-layer governance, Companion meta-agent control plane with four-layer reversible memory, and local-authority zero-trust cross-device Peers."
+      },
+      "authors": ["Tinadec Research & Engineering"],
+      "date": "2026-12-29",
+      "status": {
+        "zh-CN": "技术白皮书 · 中文版",
+        "en": "Whitepaper · ZH-CN"
+      },
+      "tags": ["Whitepaper", "TinadecOffice", "DmaEA", "Companion", "Peers", "ZH-CN"],
+      "featured": true,
+      "draft": false
+    },
+    {
+      "id": "whitepaper-tinadec-office-en",
+      "file": "whitepaper-tinadec-office.en.pdf",
+      "title": {
+        "zh-CN": "TinadecOffice 技术白皮书：超越单循环 Coding Harness 的可治理多智能体工作台（英文版）",
+        "en": "TinadecOffice Technical Whitepaper: A Governable Multi-Agent Workbench Beyond Single-Loop Coding Harnesses (English Edition)"
+      },
+      "abstract": {
+        "zh-CN": "TinadecOffice 技术白皮书 v1.0 英文版，阐述四产品解耦、Core 唯一权威、DmaEA、Super Agent 伙伴、四层可逆长记忆与跨设备零信任盲转发全景。",
+        "en": "English edition of the TinadecOffice v1.0 technical whitepaper addressing post-Codex/Claude Code/DeepSeek/MiniMax production gaps via four-product separation, TinadecCore authority, DmaEA dual-layer governance, Companion meta-agent control planes, and local-authority zero-trust Peers."
+      },
+      "authors": ["Tinadec Research & Engineering"],
+      "date": "2026-12-29",
+      "status": {
+        "zh-CN": "技术白皮书 · 英文版",
+        "en": "Whitepaper · EN"
+      },
+      "tags": ["Whitepaper", "TinadecOffice", "DmaEA", "Companion", "Peers", "EN"],
+      "featured": true,
+      "draft": false
+    },
+    {
+      "id": "paper-1-dmaea-runtime-zh",
+      "file": "paper-1-dmaea-runtime.zh-CN.pdf",
+      "title": {
+        "zh-CN": "超越 Prompt 治理的智能体团队：基于写域租约与全双工恢复的治理—执行分离架构（中文版）",
+        "en": "Beyond Prompt-Governed Agent Teams: Separating Governance from Execution (Chinese Edition)"
+      },
+      "abstract": {
+        "zh-CN": "提出 DmaEA 双层多智能体演化架构：物理分离治理层（operation）与执行层（execution），拆分三正交授权状态机，引入 12 态全双工恢复、血缘感知 Worktree 租约、审批前 TaskWriteScopeRefusal、意图驱动延迟工具加载与评测门禁晋升，并给出基于 tinadec-bench 的消融实验协议。",
+        "en": "Chinese edition of Paper 1 (arXiv cs.SE / cs.MA track) introducing DmaEA: dual-layer governance/execution separation, three orthogonal authorization state machines, 12-state full-duplex recovery, lineage-aware worktree leases, TaskWriteScopeRefusal, DeferredToolGroups, and evaluation-gated promotion."
+      },
+      "authors": ["Tinadec Research & Engineering"],
+      "date": "2026-12-29",
+      "status": {
+        "zh-CN": "试验预印本 · 中文版",
+        "en": "Preprint · ZH-CN"
+      },
+      "tags": ["DmaEA", "Governance", "Multi-Agent", "Worktree", "cs.SE", "ZH-CN"],
+      "featured": false,
+      "draft": false
+    },
+    {
+      "id": "paper-1-dmaea-runtime-en",
+      "file": "paper-1-dmaea-runtime.en.pdf",
+      "title": {
+        "zh-CN": "超越 Prompt 治理的智能体团队：基于写域租约与全双工恢复的治理—执行分离架构（英文版）",
+        "en": "Beyond Prompt-Governed Agent Teams: Separating Governance from Execution with Lease-Enforced Workspaces and Full-Duplex Recovery"
+      },
+      "abstract": {
+        "zh-CN": "Paper 1 英文版（arXiv cs.SE / cs.MA 轨道），系统对比 2026 主流 Harness（Codex、Claude Code、DeepSeek dsh-superagent、MiniMax Code），形式化 DmaEA 六条不变量与 A1–A4 消融协议。",
+        "en": "Presents DmaEA in TinadecCore (.NET 11, MIT), comparing against Codex, Claude Code, DeepSeek dsh-superagent, and MiniMax Code. Formalizes six runtime invariants, lineage-aware Git worktree leases, pre-approval TaskWriteScopeRefusal, DeferredToolGroups, composable SpaceRunOptions, and an A1–A4 ablation protocol."
+      },
+      "authors": ["Tinadec Research & Engineering"],
+      "date": "2026-12-29",
+      "status": {
+        "zh-CN": "试验预印本 · 英文版",
+        "en": "Preprint · EN"
+      },
+      "tags": ["DmaEA", "Governance", "Multi-Agent", "Worktree", "cs.SE", "EN"],
+      "featured": false,
+      "draft": false
+    },
+    {
+      "id": "paper-2-companion-memory-long-context-zh",
+      "file": "paper-2-companion-memory-long-context.zh-CN.pdf",
+      "title": {
+        "zh-CN": "元智能体伙伴：统一长对话、四层可逆长记忆与事件驱动工作流委派（中文版）",
+        "en": "Meta-Agent Companions: Long Conversations, Four-Layer Reversible Memory & Backflow (Chinese Edition)"
+      },
+      "abstract": {
+        "zh-CN": "提出 TinadecOffice 元智能体伙伴架构：以零直接写工作区的 Super Agent 控制面与有界自主门控衔接工程会话回流，以四层非对称写主权记忆实现不可变账本↔Token 封顶 Markdown 双向投影，并结合 KV-Cache 热窗、微压缩卸载与 Topic 分叉支撑长程对话。",
+        "en": "Chinese edition of Paper 2 (arXiv cs.AI / cs.HC track) detailing TinadecOffice's Meta-Agent Companion control plane, bounded autonomy, event-driven SSE backflow, four-layer ledger-to-Markdown reversible memory, KV-cache hot windows, micro-compaction, and topic branching."
+      },
+      "authors": ["Tinadec Research & Engineering"],
+      "date": "2026-12-29",
+      "status": {
+        "zh-CN": "试验预印本 · 中文版",
+        "en": "Preprint · ZH-CN"
+      },
+      "tags": ["Companion", "Super-Agent", "Long-Memory", "KV-Cache", "cs.AI", "ZH-CN"],
+      "featured": false,
+      "draft": false
+    },
+    {
+      "id": "paper-2-companion-memory-long-context-en",
+      "file": "paper-2-companion-memory-long-context.en.pdf",
+      "title": {
+        "zh-CN": "元智能体伙伴：统一长对话、四层可逆长记忆与事件驱动工作流委派（英文版）",
+        "en": "Meta-Agent Companions: Unifying Long-Horizon Conversations, Four-Layer Reversible Memory, and Event-Driven Work Delegation"
+      },
+      "abstract": {
+        "zh-CN": "Paper 2 英文版（arXiv cs.AI / cs.HC 轨道），阐述 Companion 元智能体控制面、有界自主、四层账本↔Markdown 双向投影、KV-Cache 热窗、微压缩及百轮长对话评测协议。",
+        "en": "Unites character continuity (cf. Bilibili Index-1.9B-Character) with attention-economical coordination (cf. DeepSeek dsh-superagent, MiniMax Code) via a non-mutating Companion control plane, bounded autonomy ticks, SSE work backflow, four-layer reversible ledger-to-Markdown memory, and KV-cache-preserving micro-compaction."
+      },
+      "authors": ["Tinadec Research & Engineering"],
+      "date": "2026-12-29",
+      "status": {
+        "zh-CN": "试验预印本 · 英文版",
+        "en": "Preprint · EN"
+      },
+      "tags": ["Companion", "Super-Agent", "Long-Memory", "KV-Cache", "cs.AI", "EN"],
+      "featured": false,
+      "draft": false
+    },
+    {
+      "id": "paper-3-cross-device-zero-trust-peers-zh",
+      "file": "paper-3-cross-device-zero-trust-peers.zh-CN.pdf",
+      "title": {
+        "zh-CN": "基于零信任盲转发的本地权威跨设备多智能体协同（中文版）",
+        "en": "Local-Authority Cross-Device Agent Collaboration over Zero-Trust Blind Relays (Chinese Edition)"
+      },
+      "abstract": {
+        "zh-CN": "对比云端托管沙箱与本地主权路线，提出以桌面端 TinadecCore 为唯一状态与审批权威的跨设备对等架构：结合证书指纹钉扎、peer_grants 与工作区策略、影子投影与受控接管、L1/L2/L3 阶梯竞速及 Native mTLS / PWA E2EE 双栈盲转发，保障零明文泄露与即时吊销。",
+        "en": "Chinese edition of Paper 3 (arXiv cs.CR / cs.DC track) presenting TinadecCore.Peers: local-authority cross-device collaboration via pinned device certificates, peer_access_policies, read-only shadow projections, L1/L2/L3 blind relay ladder, WsNetConn TLS 1.3 mTLS, and tinadec-peer-e2ee-web/1."
+      },
+      "authors": ["Tinadec Research & Engineering"],
+      "date": "2026-12-29",
+      "status": {
+        "zh-CN": "试验预印本 · 中文版",
+        "en": "Preprint · ZH-CN"
+      },
+      "tags": ["Peers", "Zero-Trust", "E2EE", "Cross-Device", "cs.CR", "ZH-CN"],
+      "featured": false,
+      "draft": false
+    },
+    {
+      "id": "paper-3-cross-device-zero-trust-peers-en",
+      "file": "paper-3-cross-device-zero-trust-peers.en.pdf",
+      "title": {
+        "zh-CN": "基于零信任盲转发的本地权威跨设备多智能体协同（英文版）",
+        "en": "Local-Authority Cross-Device Agent Collaboration over Zero-Trust Blind Relays"
+      },
+      "abstract": {
+        "zh-CN": "Paper 3 英文版（arXiv cs.CR / cs.DC 轨道），给出威胁模型、双栈 E2EE 握手与时序图、安全属性矩阵及跨公网延迟/变异注入评测协议。",
+        "en": "Keeps repositories, DPAPI/OS-isolated keys, and approval authority on the user's host TinadecCore while enabling Go mobile and browser PWA supervision via shadow projections, controlled delegation, an L1/L2/L3 denv-relayd v2 ladder, WsNetConn TLS 1.3 mTLS, and tinadec-peer-e2ee-web/1."
+      },
+      "authors": ["Tinadec Research & Engineering"],
+      "date": "2026-12-29",
+      "status": {
+        "zh-CN": "试验预印本 · 英文版",
+        "en": "Preprint · EN"
+      },
+      "tags": ["Peers", "Zero-Trust", "E2EE", "Cross-Device", "cs.CR", "EN"],
+      "featured": false,
+      "draft": false
+    }
+  ]
 }
