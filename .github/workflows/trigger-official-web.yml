@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'posts/**'
+      - 'papers/**'
       - 'images/**'
       - 'blog.config.json'
   workflow_dispatch:

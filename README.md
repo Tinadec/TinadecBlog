@@ -9,12 +9,19 @@ TinadecBlog/
 ├── blog.config.json              # 博客头图、标题、副标题与双语分类定义
 ├── images/                       # 头图、文章封面图与正文插图
 │   └── hero.jpg
+├── papers/                       # PDF 论文存放处 + papers.json 双语元数据
+│   ├── papers.json
+│   └── README.md
 ├── posts/
 │   ├── zh/                       # 中文 Markdown 文章
 │   └── en/                       # 英文 Markdown 文章（同名文件自动配对 hreflang）
 └── .github/workflows/
     └── trigger-official-web.yml  # 推送后自动触发官网重建
 ```
+
+## 存放 PDF 论文
+
+将 `.pdf` 文件放入 `papers/` 目录（非 Markdown），可选在 `papers/papers.json` 中补充中英文标题、摘要、作者、日期与标签，详见 [papers/README.md](./papers/README.md)。推送后会自动同步至官网 `/papers/` 与 `/en/papers/`。
 
 ## 新增文章
 
